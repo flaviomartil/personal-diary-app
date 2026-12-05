@@ -6,7 +6,7 @@ A beautiful and modern personal diary application built with React, TypeScript, 
 
 - **User Authentication**
   
-  ![Imagem do WhatsApp de 2025-01-29 à(s) 10 43 27_87ebd735](https://github.com/user-attachments/assets/5ade6400-ceb8-4c2d-bc77-8bdbf07103b8)
+  ![User Authentication](https://github.com/user-attachments/assets/5ade6400-ceb8-4c2d-bc77-8bdbf07103b8)
 
   - Secure login and registration system
   - User-specific notes and data persistence
@@ -14,7 +14,7 @@ A beautiful and modern personal diary application built with React, TypeScript, 
 
 - **Calendar Interface**
   
-  ![Imagem do WhatsApp de 2025-01-29 à(s) 10 43 06_6de0a3c5](https://github.com/user-attachments/assets/23cdfd4d-2f5a-498e-9f20-d5231fbe7e94)
+  ![Calendar Interface](https://github.com/user-attachments/assets/23cdfd4d-2f5a-498e-9f20-d5231fbe7e94)
 
   - Interactive calendar with month navigation
   - Visual indicators for days with notes
@@ -23,8 +23,8 @@ A beautiful and modern personal diary application built with React, TypeScript, 
 
 - **Note Management**
   
-  ![Imagem do WhatsApp de 2025-01-29 à(s) 10 43 12_db5cb61b](https://github.com/user-attachments/assets/91e2fc25-49c6-462a-a177-79156e5d07f0)
-  ![Imagem do WhatsApp de 2025-01-29 à(s) 10 43 20_d450060a](https://github.com/user-attachments/assets/e44153bd-d8da-4d85-9e0e-a187d5700f90)
+  ![Note Management - View](https://github.com/user-attachments/assets/91e2fc25-49c6-462a-a177-79156e5d07f0)
+  ![Note Management - Editor](https://github.com/user-attachments/assets/e44153bd-d8da-4d85-9e0e-a187d5700f90)
 
 
   - Create and edit notes for any date
